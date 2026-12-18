@@ -12,7 +12,7 @@ android {
     packaging {
         jniLibs {
             keepDebugSymbols += listOf("**/*.so")
-        }
+        }AAAAAAAAAAAAAA
     }
 
     compileOptions {
